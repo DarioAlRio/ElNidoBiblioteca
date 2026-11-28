@@ -608,6 +608,7 @@ main { position: relative; z-index: 1; }
   background: radial-gradient(circle at 35% 30%, #ffffff, #f6efe0);
   border: 1px solid #c9a961;
   box-shadow: 0 0 0 4px #f7f1e3, 0 0 0 5px #d8c08a;
+  color: #27345f;            /* trazo azul marino, como el título */
 }
 .tarjeta--regencia h2 {
   font-family: "Pinyon Script", var(--serif);
