@@ -552,11 +552,32 @@ main { position: relative; z-index: 1; }
 .tarjeta--ancha { grid-column: 1 / -1; }   /* ocupa toda la fila de la rejilla */
 
 /* Cuentacuentos con aire de la Regencia: azul empolvado, marco dorado
-   doble con florituras en las esquinas, título en cursiva y medallón. */
+   doble, grabado floral en dos esquinas y tipografías de época.
+   - Tipografías Cormorant Garamond y Pinyon Script (licencia SIL OFL,
+     ver fuentes/OFL-*.txt), servidas desde la propia web.
+   - Esquinas: «Bouquet ornament corner», grabado del siglo XIX de dominio
+     público (Wikimedia Commons), pasado a dorado. */
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("fuentes/cormorant-garamond-500.woff2") format("woff2");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("fuentes/cormorant-garamond-500-italic.woff2") format("woff2");
+  font-weight: 500; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "Pinyon Script";
+  src: url("fuentes/pinyon-script.woff2") format("woff2");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
 .tarjeta--regencia {
+  --oro: #b08a3e;
+  --esquina: clamp(78px, 22%, 112px);
   position: relative;
   text-align: center;
-  padding: 2rem 2.2rem 1.9rem;
+  padding: 2.2rem 2.4rem 2.1rem;
   color: #34406b;
   border: 1px solid #c9a961;
   background:
@@ -567,22 +588,20 @@ main { position: relative; z-index: 1; }
   background-color: #e3ebf7;
   box-shadow: 0 0 0 5px #fbf8f1, 0 0 0 6px #d8c08a, 0 10px 30px rgba(52, 64, 107, .16);
 }
-.tarjeta--regencia::before {        /* marco interior dorado con esquinas */
+.tarjeta--regencia::before {        /* marco interior y grabado en dos esquinas */
   content: "";
   position: absolute;
   inset: 9px;
-  border: 1px solid rgba(184, 146, 74, .55);
+  border: 1px solid rgba(176, 138, 62, .5);
   border-radius: 3px;
   pointer-events: none;
   background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='%23b8924a' stroke-width='1.1' stroke-linecap='round'%3E%3Cg transform='rotate%280 22 22%29'%3E%3Cpath d='M3 30C3 13 13 3 30 3'/%3E%3Cpath d='M8 34C8 18 18 8 34 8'/%3E%3Cpath d='M3 30c0 5 4 7 7 5'/%3E%3Cpath d='M30 3c5 0 7 4 5 7'/%3E%3Cpath d='M13 13c3 1 5 3 6 6'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23b8924a'/%3E%3C/g%3E%3C/svg%3E") top left / 44px no-repeat,
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='%23b8924a' stroke-width='1.1' stroke-linecap='round'%3E%3Cg transform='rotate%2890 22 22%29'%3E%3Cpath d='M3 30C3 13 13 3 30 3'/%3E%3Cpath d='M8 34C8 18 18 8 34 8'/%3E%3Cpath d='M3 30c0 5 4 7 7 5'/%3E%3Cpath d='M30 3c5 0 7 4 5 7'/%3E%3Cpath d='M13 13c3 1 5 3 6 6'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23b8924a'/%3E%3C/g%3E%3C/svg%3E") top right / 44px no-repeat,
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='%23b8924a' stroke-width='1.1' stroke-linecap='round'%3E%3Cg transform='rotate%28180 22 22%29'%3E%3Cpath d='M3 30C3 13 13 3 30 3'/%3E%3Cpath d='M8 34C8 18 18 8 34 8'/%3E%3Cpath d='M3 30c0 5 4 7 7 5'/%3E%3Cpath d='M30 3c5 0 7 4 5 7'/%3E%3Cpath d='M13 13c3 1 5 3 6 6'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23b8924a'/%3E%3C/g%3E%3C/svg%3E") bottom right / 44px no-repeat,
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='%23b8924a' stroke-width='1.1' stroke-linecap='round'%3E%3Cg transform='rotate%28270 22 22%29'%3E%3Cpath d='M3 30C3 13 13 3 30 3'/%3E%3Cpath d='M8 34C8 18 18 8 34 8'/%3E%3Cpath d='M3 30c0 5 4 7 7 5'/%3E%3Cpath d='M30 3c5 0 7 4 5 7'/%3E%3Cpath d='M13 13c3 1 5 3 6 6'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23b8924a'/%3E%3C/g%3E%3C/svg%3E") bottom left / 44px no-repeat;
+    url("img/adornos/esquina-flores.webp") top 4px left 4px / var(--esquina) auto no-repeat,
+    url("img/adornos/esquina-flores-2.webp") bottom 4px right 4px / var(--esquina) auto no-repeat;
 }
 .tarjeta--regencia > * { position: relative; }
 .tarjeta--regencia .tarjeta__icono {     /* medallón */
-  margin: 0 auto 1rem;
+  margin: 0 auto .6rem;
   width: 58px;
   height: 58px;
   border-radius: 50%;
@@ -591,21 +610,23 @@ main { position: relative; z-index: 1; }
   box-shadow: 0 0 0 4px #f7f1e3, 0 0 0 5px #d8c08a;
 }
 .tarjeta--regencia h2 {
-  font-family: var(--serif);
-  font-style: italic;
-  font-weight: 500;
-  letter-spacing: .02em;
-  color: #2b3866;
-  margin-bottom: .2rem;
+  font-family: "Pinyon Script", var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.5rem, 6vw, 3.1rem);
+  line-height: 1.15;
+  letter-spacing: 0;
+  color: #27345f;
+  margin-bottom: 0;
 }
-.tarjeta--regencia .adorno { display: block; width: 130px; margin: 0 auto .9rem; color: #b8924a; }
+.tarjeta--regencia .adorno { display: block; width: 130px; margin: .1rem auto .8rem; color: var(--oro); }
 .tarjeta--regencia .adorno svg { display: block; width: 100%; height: auto; }
 .tarjeta--regencia p {
-  font-family: var(--serif);
-  font-size: 1.06rem;
-  line-height: 1.6;
-  color: #3e4870;
-  max-width: 34ch;
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.28rem;
+  line-height: 1.45;
+  color: #36416b;
+  max-width: 30ch;
   margin-inline: auto;
 }
 .tarjeta--enlazada:hover {
