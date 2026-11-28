@@ -549,6 +549,7 @@ main { position: relative; z-index: 1; }
               border-color var(--transicion);
 }
 .tarjeta--enlazada { display: block; text-decoration: none; color: inherit; }
+.tarjeta--ancha { grid-column: 1 / -1; }   /* ocupa toda la fila de la rejilla */
 .tarjeta--enlazada:hover {
   transform: translateY(-3px);
   box-shadow: var(--sombra-alta);
