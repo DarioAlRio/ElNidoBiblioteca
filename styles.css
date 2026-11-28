@@ -631,6 +631,129 @@ main { position: relative; z-index: 1; }
   max-width: 30ch;
   margin-inline: auto;
 }
+/* PRUEBA: estilo Regencia en toda la página de Actividades
+   (<body class="pagina-regencia">). Para quitarlo basta con borrar la clase.
+   Ornamentos de dominio público (Wikimedia Commons), pasados a dorado:
+   - lira.webp: «Twentieth Century Ornament 21 (lyre with laurels)»
+   - voluta.webp: cul-de-lampe de Hachette n.º 2
+   - pina.webp: «Cul-de-lampe à la pomme de pin» (CC0) */
+.pagina-regencia {
+  --fondo: #f8f5ee;              /* papel crema */
+  --fondo-alt: #e6edf8;          /* azul empolvado */
+  --borde: #e4d6b2;              /* dorado pálido */
+  --borde-fuerte: #cdb57c;
+  --texto-suave: #4a5478;
+  --azul-regencia: #27345f;
+  --oro: #b08a3e;
+}
+.pagina-regencia main h1,
+.pagina-regencia main .seccion > .contenedor > .seccion__cabecera h2 {
+  font-family: "Pinyon Script", var(--serif);
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 1.15;
+  color: var(--azul-regencia);
+}
+.pagina-regencia main h1 { font-size: clamp(2.7rem, 6.5vw, 4.4rem); margin-bottom: .2rem; }
+.pagina-regencia main .seccion > .contenedor > .seccion__cabecera h2 { font-size: clamp(2.4rem, 5.5vw, 3.4rem); margin-bottom: .2rem; }
+.pagina-regencia .antetitulo {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: .95rem;
+  letter-spacing: .26em;
+  color: #9a7633;
+}
+.pagina-regencia .destacado,
+.pagina-regencia main .seccion > .contenedor > p,
+.pagina-regencia main .seccion > .contenedor > ul {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.22rem;
+  line-height: 1.55;
+  color: #36416b;
+}
+.pagina-regencia .destacado { font-size: clamp(1.25rem, 2.4vw, 1.5rem); }
+/* cabecera con velo azul y crema en lugar del verde */
+.pagina-regencia .cabecera-foto {
+  background:
+    linear-gradient(90deg, rgba(248, 245, 238, .97) 0%, rgba(240, 243, 250, .92) 42%, rgba(230, 237, 248, .35) 74%, rgba(230, 237, 248, .08) 100%),
+    var(--foto) 70% center / cover no-repeat;
+  border-bottom: 1px solid #d8c08a;
+  box-shadow: inset 0 -5px 0 #f8f5ee, inset 0 -6px 0 #e4d6b2;
+}
+@media (max-width: 760px) {
+  .pagina-regencia .cabecera-foto {
+    background:
+      linear-gradient(180deg, rgba(248, 245, 238, .95) 0%, rgba(240, 243, 250, .88) 60%, rgba(230, 237, 248, .55) 100%),
+      var(--foto) 75% center / cover no-repeat;
+  }
+}
+.pagina-regencia .vineta { display: block; width: 78px; height: auto; margin: 0 0 .8rem; }
+.pagina-regencia .adorno-seccion { display: block; width: 108px; height: auto; margin: .3rem 0 1.1rem; }
+/* secciones de texto: cabecera centrada como en un libro antiguo */
+.pagina-regencia .contenedor--estrecho > .seccion__cabecera { text-align: center; margin-inline: auto; }
+.pagina-regencia .contenedor--estrecho > .seccion__cabecera .adorno-seccion { margin-inline: auto; }
+.pagina-regencia .seccion--alt {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, .7), transparent 60%),
+    linear-gradient(170deg, #e8eff9, #ece6f4);
+  border-block: 1px solid #d8c08a;
+  box-shadow: inset 0 5px 0 #f8f5ee, inset 0 6px 0 #e4d6b2, inset 0 -5px 0 #f8f5ee, inset 0 -6px 0 #e4d6b2;
+}
+/* listas con rombo dorado */
+.pagina-regencia main .seccion > .contenedor > ul { list-style: none; padding-left: 0; }
+.pagina-regencia main .seccion > .contenedor > ul li { padding-left: 1.4em; position: relative; margin-bottom: .4rem; }
+.pagina-regencia main .seccion > .contenedor > ul li::before {
+  content: "";
+  position: absolute;
+  left: .2em;
+  top: .62em;
+  width: .42em;
+  height: .42em;
+  background: var(--oro);
+  transform: rotate(45deg);
+}
+.pagina-regencia .remate { display: block; width: 110px; height: auto; margin: 2.2rem auto 0; opacity: .9; }
+/* botones: azul marino con lomo dorado */
+.pagina-regencia .boton--principal {
+  background: var(--azul-regencia);
+  border-color: var(--azul-regencia);
+  border-left-color: var(--oro);
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.12rem;
+  letter-spacing: .03em;
+}
+.pagina-regencia .boton--principal:hover {
+  background: #1c2748;
+  border-color: #1c2748;
+  border-left-color: #d1ab5c;
+}
+
+/* «¿Cómo participar?»: lista centrada con un rombo dorado en vez de punto */
+.tarjeta--regencia ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto 1rem;
+  max-width: 46ch;
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.2rem;
+  line-height: 1.45;
+  color: #36416b;
+}
+.tarjeta--regencia li { margin-bottom: .55rem; }
+.tarjeta--regencia li::before {
+  content: "";
+  display: inline-block;
+  width: .42em;
+  height: .42em;
+  margin: 0 .55em .12em 0;
+  background: var(--oro);
+  transform: rotate(45deg);
+}
+.tarjeta--ancha.tarjeta--regencia p { max-width: 46ch; }
+.tarjeta--regencia a:not(.boton) { color: #27345f; }
 .tarjeta--enlazada:hover {
   transform: translateY(-3px);
   box-shadow: var(--sombra-alta);
