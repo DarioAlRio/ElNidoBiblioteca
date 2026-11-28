@@ -566,6 +566,14 @@ main { position: relative; z-index: 1; }
   color: var(--acento-osc);
 }
 .tarjeta__icono svg { width: 23px; height: 23px; }
+/* Cada icono de una rejilla lleva su color, en este orden: morado,
+   terracota, oliva, azul petróleo, mostaza y frambuesa (y vuelta a empezar). */
+.rejilla > :nth-child(6n+1) .tarjeta__icono { background: #e3d6f7; color: #5b2f99; }
+.rejilla > :nth-child(6n+2) .tarjeta__icono { background: #fbd6c2; color: #a33f12; }
+.rejilla > :nth-child(6n+3) .tarjeta__icono { background: #d6eabb; color: #3f6b12; }
+.rejilla > :nth-child(6n+4) .tarjeta__icono { background: #cce5ee; color: #1f6680; }
+.rejilla > :nth-child(6n+5) .tarjeta__icono { background: #f8e2a4; color: #855a00; }
+.rejilla > :nth-child(6n+6) .tarjeta__icono { background: #f8d1df; color: #a3254f; }
 
 /* Icono de libro en catálogo, ficha y recomendación, con tono por público */
 .icono-libro { display: grid; place-items: center; color: var(--acento-osc); background: var(--acento-suave); }
