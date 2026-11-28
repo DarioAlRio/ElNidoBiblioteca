@@ -619,8 +619,9 @@ main { position: relative; z-index: 1; }
   color: #27345f;
   margin-bottom: 0;
 }
-.tarjeta--regencia .adorno { display: block; width: 130px; margin: .1rem auto .8rem; color: var(--oro); }
-.tarjeta--regencia .adorno svg { display: block; width: 100%; height: auto; }
+/* separador: regla con doble voluta de «The Chinese Repository» (1832),
+   dominio público (Wikimedia Commons), pasada a dorado */
+.tarjeta--regencia .adorno { display: block; width: min(230px, 70%); height: auto; margin: .25rem auto 1rem; }
 .tarjeta--regencia p {
   font-family: "Cormorant Garamond", var(--serif);
   font-weight: 500;
