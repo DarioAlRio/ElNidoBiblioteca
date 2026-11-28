@@ -550,6 +550,64 @@ main { position: relative; z-index: 1; }
 }
 .tarjeta--enlazada { display: block; text-decoration: none; color: inherit; }
 .tarjeta--ancha { grid-column: 1 / -1; }   /* ocupa toda la fila de la rejilla */
+
+/* Cuentacuentos con aire de la Regencia: azul empolvado, marco dorado
+   doble con florituras en las esquinas, título en cursiva y medallón. */
+.tarjeta--regencia {
+  position: relative;
+  text-align: center;
+  padding: 2rem 2.2rem 1.9rem;
+  color: #34406b;
+  border: 1px solid #c9a961;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, .85), transparent 60%),
+    radial-gradient(circle at 15% 85%, rgba(232, 214, 240, .7), transparent 45%),
+    radial-gradient(circle at 85% 90%, rgba(250, 225, 232, .6), transparent 40%),
+    linear-gradient(160deg, #e6eef9 0%, #dfe8f6 45%, #ece5f4 100%);
+  background-color: #e3ebf7;
+  box-shadow: 0 0 0 5px #fbf8f1, 0 0 0 6px #d8c08a, 0 10px 30px rgba(52, 64, 107, .16);
+}
+.tarjeta--regencia::before {        /* marco interior dorado con esquinas */
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 1px solid rgba(184, 146, 74, .55);
+  border-radius: 3px;
+  pointer-events: none;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='%23b8924a' stroke-width='1.1' stroke-linecap='round'%3E%3Cg transform='rotate%280 22 22%29'%3E%3Cpath d='M3 30C3 13 13 3 30 3'/%3E%3Cpath d='M8 34C8 18 18 8 34 8'/%3E%3Cpath d='M3 30c0 5 4 7 7 5'/%3E%3Cpath d='M30 3c5 0 7 4 5 7'/%3E%3Cpath d='M13 13c3 1 5 3 6 6'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23b8924a'/%3E%3C/g%3E%3C/svg%3E") top left / 44px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='%23b8924a' stroke-width='1.1' stroke-linecap='round'%3E%3Cg transform='rotate%2890 22 22%29'%3E%3Cpath d='M3 30C3 13 13 3 30 3'/%3E%3Cpath d='M8 34C8 18 18 8 34 8'/%3E%3Cpath d='M3 30c0 5 4 7 7 5'/%3E%3Cpath d='M30 3c5 0 7 4 5 7'/%3E%3Cpath d='M13 13c3 1 5 3 6 6'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23b8924a'/%3E%3C/g%3E%3C/svg%3E") top right / 44px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='%23b8924a' stroke-width='1.1' stroke-linecap='round'%3E%3Cg transform='rotate%28180 22 22%29'%3E%3Cpath d='M3 30C3 13 13 3 30 3'/%3E%3Cpath d='M8 34C8 18 18 8 34 8'/%3E%3Cpath d='M3 30c0 5 4 7 7 5'/%3E%3Cpath d='M30 3c5 0 7 4 5 7'/%3E%3Cpath d='M13 13c3 1 5 3 6 6'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23b8924a'/%3E%3C/g%3E%3C/svg%3E") bottom right / 44px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44' fill='none' stroke='%23b8924a' stroke-width='1.1' stroke-linecap='round'%3E%3Cg transform='rotate%28270 22 22%29'%3E%3Cpath d='M3 30C3 13 13 3 30 3'/%3E%3Cpath d='M8 34C8 18 18 8 34 8'/%3E%3Cpath d='M3 30c0 5 4 7 7 5'/%3E%3Cpath d='M30 3c5 0 7 4 5 7'/%3E%3Cpath d='M13 13c3 1 5 3 6 6'/%3E%3Ccircle cx='12' cy='12' r='1.6' fill='%23b8924a'/%3E%3C/g%3E%3C/svg%3E") bottom left / 44px no-repeat;
+}
+.tarjeta--regencia > * { position: relative; }
+.tarjeta--regencia .tarjeta__icono {     /* medallón */
+  margin: 0 auto 1rem;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffffff, #f6efe0);
+  border: 1px solid #c9a961;
+  box-shadow: 0 0 0 4px #f7f1e3, 0 0 0 5px #d8c08a;
+}
+.tarjeta--regencia h2 {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  letter-spacing: .02em;
+  color: #2b3866;
+  margin-bottom: .2rem;
+}
+.tarjeta--regencia .adorno { display: block; width: 130px; margin: 0 auto .9rem; color: #b8924a; }
+.tarjeta--regencia .adorno svg { display: block; width: 100%; height: auto; }
+.tarjeta--regencia p {
+  font-family: var(--serif);
+  font-size: 1.06rem;
+  line-height: 1.6;
+  color: #3e4870;
+  max-width: 34ch;
+  margin-inline: auto;
+}
 .tarjeta--enlazada:hover {
   transform: translateY(-3px);
   box-shadow: var(--sombra-alta);
