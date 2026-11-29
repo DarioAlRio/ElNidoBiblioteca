@@ -2272,3 +2272,23 @@ html.intro-montada::before { display: none; }
   font-weight: 400;
   font-style: normal;
 }
+
+/* Nombre del pueblo sobre el mapa (en texto, para que no se recorte en el móvil) */
+.mapa__nombre {
+  position: absolute;
+  left: clamp(.9rem, 4vw, 2.2rem);
+  top: clamp(.6rem, 3vw, 1.6rem);
+  font: 400 clamp(1.9rem, 5vw, 2.9rem)/1.1 "Parisienne", "Pinyon Script", cursive;
+  color: #4d2f78;
+  text-shadow: 0 0 2px #f1efe8, 0 0 5px #f1efe8, 0 0 9px #f1efe8;
+  pointer-events: none;
+}
+.mapa__nombre small {
+  display: block;
+  margin: .1rem 0 0 .35rem;
+  font: 700 clamp(.62rem, 1.6vw, .8rem)/1 "Cormorant Garamond", var(--serif);
+  letter-spacing: .32em;
+  text-transform: uppercase;
+  color: #8f6c2c;
+  text-shadow: 0 0 2px #f1efe8, 0 0 4px #f1efe8;
+}
