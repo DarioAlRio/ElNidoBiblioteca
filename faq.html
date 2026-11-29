@@ -25,6 +25,8 @@
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3">
 <script>/* Intro: una vez por sesión del navegador, sin cookies (ver iniciarIntro() en script.js) */(function(){try{document.cookie="elnido_intro=; path=/; max-age=0";var s=sessionStorage,l=localStorage,a=Date.now(),v=+l.getItem("elnido-activa")||0;l.setItem("elnido-activa",a);l.removeItem("elnido-ultima-visita");if(!s.getItem("elnido-intro")){s.setItem("elnido-intro","1");if(a-v>9e4&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("con-intro");addEventListener("load",function(){var h=document.documentElement;if(!h.classList.contains("intro-montada"))h.classList.remove("con-intro")})}}}catch(e){}})()</script>
+<link rel="preload" href="fuentes/pinyon-script.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/cormorant-garamond-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 
 <script type="application/ld+json">
@@ -110,7 +112,7 @@
 }
 </script>
 </head>
-<body>
+<body class="pagina-regencia">
 <a class="saltar-a-contenido" href="#contenido">Saltar al contenido</a>
 
 <header class="cabecera">
@@ -144,8 +146,10 @@
   <section class="seccion">
     <div class="contenedor contenedor--estrecho">
       <div class="seccion__cabecera">
+        <img class="vineta" src="img/adornos/lira.webp" width="240" height="360" alt="">
         <p class="antetitulo">Dudas habituales</p>
         <h1>Preguntas frecuentes</h1>
+        <img class="adorno-seccion" src="img/adornos/voluta.webp" width="396" height="200" alt="">
         <p class="destacado">Lo que más nos preguntan sobre horarios, préstamos y donaciones. Si tu duda no está aquí, escríbenos y la añadimos.</p>
       </div>
 
@@ -259,7 +263,8 @@
         </div>
       </div>
 
-      <p style="margin-top:2.5rem"><a class="boton boton--principal" href="contacto.html"><svg class="boton__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>Preguntar otra cosa</span><svg class="boton__flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+      <p class="faq-final"><a class="boton boton--principal" href="contacto.html"><svg class="boton__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg><span>Preguntar otra cosa</span><svg class="boton__flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+      <img class="remate" src="img/adornos/pina.webp" width="297" height="200" alt="">
     </div>
   </section>
 </main>

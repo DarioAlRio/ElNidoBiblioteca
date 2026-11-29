@@ -730,6 +730,63 @@ main { position: relative; z-index: 1; }
   border-left-color: #d1ab5c;
 }
 
+/* Preguntas frecuentes en estilo Regencia: el acordeón va dentro de un
+   marco como el de las fichas de Actividades */
+.pagina-regencia .contenedor--estrecho > .seccion__cabecera .vineta { margin-inline: auto; }
+.pagina-regencia .faq-final { margin-top: 2.6rem; text-align: center; }
+.pagina-regencia .acordeon {
+  --esquina: clamp(64px, 15%, 92px);
+  position: relative;
+  margin-top: 1rem;
+  padding: 3.2rem 2.6rem 3.4rem;
+  border: 1px solid #c9a961;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, .85), transparent 60%),
+    radial-gradient(circle at 15% 85%, rgba(232, 214, 240, .7), transparent 45%),
+    radial-gradient(circle at 85% 90%, rgba(250, 225, 232, .6), transparent 40%),
+    linear-gradient(160deg, #e6eef9 0%, #dfe8f6 45%, #ece5f4 100%);
+  background-color: #e3ebf7;
+  box-shadow: 0 0 0 5px #fbf8f1, 0 0 0 6px #d8c08a, 0 10px 30px rgba(52, 64, 107, .16);
+}
+.pagina-regencia .acordeon::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 1px solid rgba(176, 138, 62, .5);
+  border-radius: 3px;
+  pointer-events: none;
+  background:
+    url("img/adornos/esquina-flores.webp") top 4px left 4px / var(--esquina) auto no-repeat,
+    url("img/adornos/esquina-flores-2.webp") bottom 4px right 4px / var(--esquina) auto no-repeat;
+}
+.pagina-regencia .acordeon__item { position: relative; border-bottom: 1px solid rgba(176, 138, 62, .35); }
+.pagina-regencia .acordeon__item:last-child { border-bottom: 0; }
+.pagina-regencia .acordeon__boton {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.32rem;
+  line-height: 1.3;
+  color: var(--azul-regencia);
+}
+.pagina-regencia .acordeon__boton:hover { color: #9a7633; }
+.pagina-regencia .acordeon__signo {
+  border-color: #c9a961;
+  background: radial-gradient(circle at 35% 30%, #ffffff, #f6efe0);
+  color: var(--oro);
+}
+.pagina-regencia .acordeon__panel p {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #36416b;
+}
+.pagina-regencia .acordeon__panel a { color: var(--azul-regencia); }
+@media (max-width: 560px) {
+  .pagina-regencia .acordeon { padding: 2.8rem 1.3rem 3rem; }
+  .pagina-regencia .acordeon__boton { font-size: 1.2rem; }
+}
+
 /* «¿Cómo participar?»: lista centrada con un rombo dorado en vez de punto */
 .tarjeta--regencia ul {
   list-style: none;
