@@ -1302,20 +1302,27 @@ main { position: relative; z-index: 1; }
 
 /* Pie de página de época: oliva profundo con oro */
 /* sin hueco entre el estampado y el pie: el margen pasa a ser relleno de main */
+/* si la página acaba en una sección de color (Contacto), esa sección toca el
+   pie directamente, sin franja de estampado ni doble filete de por medio */
+.regencia-nido main:has(> .seccion--alt:last-child) { padding-bottom: 0; }
+.regencia-nido main > .seccion--alt:last-child {
+  border-bottom: 0;
+  box-shadow: inset 0 5px 0 #f8f5ee, inset 0 6px 0 #e4d6b2;
+}
 .regencia-nido main { padding-bottom: clamp(3rem, 7vw, 5rem); }
 .regencia-nido .pie { margin-top: 0; }
 .regencia-nido .pie {
   border-top: 1px solid var(--oro);
   box-shadow: inset 0 4px 0 #2c3320, inset 0 5px 0 rgba(176, 138, 62, .55);
 }
-.regencia-nido .pie::before {           /* voluta dorada que abre el pie */
+.regencia-nido .pie::before {           /* el pelícano en su nido abre el pie */
   content: "";
   display: block;
-  width: 120px;
-  height: 61px;
-  margin: -.6rem auto 1.8rem;
-  background: url("img/adornos/voluta.webp") center / contain no-repeat;
-  opacity: .9;
+  width: 86px;
+  height: 90px;
+  margin: -.4rem auto 1.8rem;
+  background: url("img/adornos/coleccion/pelicano-nido.webp") center / contain no-repeat;
+  opacity: .95;
 }
 .regencia-nido .pie__marca span {
   font-family: "Pinyon Script", var(--serif);
