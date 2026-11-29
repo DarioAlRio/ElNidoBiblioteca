@@ -28,6 +28,7 @@
 <script>/* Intro: una vez por sesión del navegador, sin cookies (ver iniciarIntro() en script.js) */(function(){try{document.cookie="elnido_intro=; path=/; max-age=0";var s=sessionStorage,l=localStorage,a=Date.now(),v=+l.getItem("elnido-activa")||0;l.setItem("elnido-activa",a);l.removeItem("elnido-ultima-visita");if(!s.getItem("elnido-intro")){s.setItem("elnido-intro","1");if(a-v>9e4&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("con-intro");addEventListener("load",function(){var h=document.documentElement;if(!h.classList.contains("intro-montada"))h.classList.remove("con-intro")})}}}catch(e){}})()</script>
 <link rel="preload" href="fuentes/pinyon-script.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fuentes/cormorant-garamond-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/cormorant-garamond-500-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 
 <script type="application/ld+json">
