@@ -970,6 +970,82 @@ main { position: relative; z-index: 1; }
 .regencia-nido.fondo-foto .antetitulo { color: #7d5f22; }
 /* la llama sobre «Echar una mano»: alguien mantiene la luz encendida */
 .regencia-nido .vineta--llama { width: 52px; }
+/* Inicio: la estantería «Saca un libro» con marco de época */
+.regencia-nido .estanteria {
+  position: relative;
+  border: 1px solid #c9a961;
+  border-radius: 0;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, .95), transparent 65%),
+    linear-gradient(170deg, #fbfaf4 0%, #f1f3e6 60%, #efebf4 100%);
+  box-shadow: 0 0 0 5px #fbf8f1, 0 0 0 6px #d8c08a, 0 14px 34px rgba(52, 64, 38, .2);
+  padding: 1.6rem 1.6rem 1.3rem;
+}
+.regencia-nido .estanteria::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1px solid rgba(176, 138, 62, .45);
+  pointer-events: none;
+}
+.regencia-nido .estanteria > * { position: relative; }
+.regencia-nido .estanteria__titulo {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: .22em;
+  color: #8f6c2c;
+  text-align: center;
+}
+.regencia-nido .estanteria--foto .estanteria__lomos { mix-blend-mode: multiply; }
+.regencia-nido .recomendacion { border-top: 1px solid rgba(176, 138, 62, .45); }
+.regencia-nido .recomendacion__emoji {
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px #fbf8f1, 0 0 0 4px #d8c08a;
+}
+.regencia-nido .recomendacion__titulo {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 700;
+  font-size: 1.4rem;
+  line-height: 1.2;
+  color: var(--azul-regencia);
+}
+.regencia-nido .recomendacion__autor {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.08rem;
+  color: #59603f;
+}
+.regencia-nido .recomendacion__desc {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.15rem;
+  color: #3f4530;
+}
+.regencia-nido .recomendacion__pie { justify-content: center; }
+/* botones claros (secundario y fantasma): papel crema, filete y lomo dorados */
+.regencia-nido .boton--secundario,
+.regencia-nido .boton--fantasma {
+  background: #fbf8f1;
+  border-color: #d8c08a;
+  border-left-color: var(--oro);
+  color: var(--azul-regencia);
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 700;
+  font-size: 1.05rem;
+  letter-spacing: .02em;
+}
+.regencia-nido .boton--fantasma { font-size: 1rem; }
+.regencia-nido .boton--secundario:hover,
+.regencia-nido .boton--fantasma:hover {
+  background: #fff;
+  border-color: var(--oro);
+  border-left-color: var(--azul-regencia);
+  color: var(--azul-regencia);
+}
+.regencia-nido .boton--principal { font-weight: 700; }
+
 /* 404 */
 .regencia-nido .error-404__foto { mix-blend-mode: multiply; }
 .regencia-nido .error-404 .contenedor { text-align: center; }
