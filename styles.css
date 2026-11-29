@@ -808,6 +808,67 @@ main { position: relative; z-index: 1; }
 .regencia-nido .acordeon__item { border-bottom-color: rgba(139, 148, 85, .35); }
 .regencia-nido .boton--principal:hover { background: #3a2160; border-color: #3a2160; }
 
+/* Preguntas frecuentes: papel pintado de damasco muy tenue (el jarrón
+   de flores de la colección repetido al tresbolillo) y ficha lateral */
+.regencia-nido main {
+  background:
+    radial-gradient(ellipse 46% 70% at 50% 32%, var(--fondo) 35%, rgba(241, 243, 232, 0) 100%),
+    url("img/adornos/damasco.webp") center top / 180px 200px repeat,
+    var(--fondo);
+}
+.faq-rejilla { display: grid; gap: 2.6rem; align-items: start; }
+@media (min-width: 1000px) {
+  .faq-rejilla { grid-template-columns: minmax(0, 1fr) 340px; max-width: 1120px; }
+  .faq-lateral { position: sticky; top: 6.5rem; }
+}
+.pagina-regencia .faq-rejilla .acordeon { margin-top: 0; }
+.faq-lateral {
+  position: relative;
+  text-align: center;
+  padding: 2.2rem 1.8rem 2.2rem;
+  border: 1px solid #c9a961;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, .9), transparent 65%),
+    linear-gradient(170deg, #f7f6ee 0%, #eef0e2 60%, #ebe6f1 100%);
+  box-shadow: 0 0 0 5px #fbf8f1, 0 0 0 6px #d8c08a, 0 10px 30px rgba(52, 64, 38, .14);
+}
+.faq-lateral::before {
+  content: "";
+  position: absolute;
+  inset: 9px;
+  border: 1px solid rgba(176, 138, 62, .5);
+  border-radius: 3px;
+  pointer-events: none;
+}
+.faq-lateral > * { position: relative; }
+.faq-lateral__vineta { display: block; width: 108px; height: auto; margin: 0 auto .6rem; }
+.faq-lateral h2 {
+  font-family: "Pinyon Script", var(--serif);
+  font-weight: 400;
+  font-size: clamp(1.9rem, 7vw, 2.15rem);
+  line-height: 1.15;
+  letter-spacing: 0;
+  color: var(--azul-regencia);
+  margin: 0;
+}
+.faq-lateral__linea { display: block; width: 170px; height: auto; margin: .5rem auto 1rem; }
+.faq-lateral p,
+.faq-lateral__datos {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.15rem;
+  line-height: 1.45;
+  color: #3f4530;
+}
+.faq-lateral__datos { list-style: none; padding: 0; margin: 1.1rem 0 1.4rem; }
+.faq-lateral__datos li { margin-bottom: .35rem; }
+.faq-lateral__datos a { color: var(--azul-regencia); text-decoration-color: rgba(176, 138, 62, .6); }
+.faq-lateral__boton { margin: 0; }
+@media (max-width: 999px) {
+  .faq-lateral { max-width: 520px; margin-inline: auto; width: 100%; }
+  .faq-rejilla { max-width: 780px; }
+}
+
 /* «¿Cómo participar?»: lista centrada con un rombo dorado en vez de punto */
 .tarjeta--regencia ul {
   list-style: none;
