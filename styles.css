@@ -962,6 +962,8 @@ main { position: relative; z-index: 1; }
 /* Catálogo: la cabecera va sobre la foto, así que el texto más oscuro */
 .regencia-nido.fondo-foto .seccion__cabecera > p:not(.antetitulo) { color: #2c3320; }
 .regencia-nido.fondo-foto .antetitulo { color: #7d5f22; }
+/* la llama sobre «Echar una mano»: alguien mantiene la luz encendida */
+.regencia-nido .vineta--llama { width: 52px; }
 /* 404 */
 .regencia-nido .error-404__foto { mix-blend-mode: multiply; }
 .regencia-nido .error-404 .contenedor { text-align: center; }
