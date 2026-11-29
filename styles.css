@@ -1357,7 +1357,7 @@ main { position: relative; z-index: 1; }
   color: #b9bf9a;
 }
 
-/* Contacto: mapa con marco dorado (el puntero de época va dibujado en img/mapa.webp) */
+/* Contacto: mapa con marco dorado (el puntero morado con filetes dorados va dibujado en img/mapa.webp) */
 .regencia-nido .mapa {
   border: 1px solid #c9a961;
   border-radius: 0;
