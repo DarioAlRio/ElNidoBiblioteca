@@ -1046,6 +1046,174 @@ main { position: relative; z-index: 1; }
 }
 .regencia-nido .boton--principal { font-weight: 700; }
 
+/* Etiquetas de los libros (estantería, catálogo y ficha) */
+.regencia-nido .etiqueta {
+  padding: .16rem .62rem .2rem;
+  border-color: #d8c08a;
+  background: #fbf8f1;
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 700;
+  font-size: .9rem;
+  letter-spacing: .02em;
+  color: #5c6626;
+}
+.regencia-nido .etiqueta--publico { background: #efe8f8; border-color: #cbb8e6; color: var(--azul-regencia); }
+
+/* Catálogo: fichas de libro con marco de época */
+.regencia-nido .libro {
+  position: relative;
+  border: 1px solid #c9a961;
+  border-radius: 0;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, .95), transparent 70%),
+    linear-gradient(165deg, #fbfaf4 0%, #f2f4e8 65%, #f0ecf5 100%);
+  box-shadow: 0 0 0 3px #fbf8f1, 0 0 0 4px #e0cf9f, 0 6px 18px rgba(52, 64, 38, .12);
+  padding: 1.2rem 1.2rem 1.1rem;
+}
+.regencia-nido .libro::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(176, 138, 62, .3);
+  pointer-events: none;
+}
+.regencia-nido .libro > * { position: relative; }
+.regencia-nido .libro:hover {
+  border-color: var(--oro);
+  box-shadow: 0 0 0 3px #fbf8f1, 0 0 0 4px #c9a961, 0 12px 28px rgba(52, 64, 38, .2);
+}
+.regencia-nido .libro__emoji,
+.regencia-nido .recomendacion__emoji {
+  border-radius: 50%;
+  box-shadow: 0 0 0 3px #fbf8f1, 0 0 0 4px #d8c08a;
+}
+.regencia-nido .libro__titulo {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 700;
+  font-size: 1.28rem;
+  line-height: 1.2;
+  color: var(--azul-regencia);
+}
+.regencia-nido .libro__autor {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.05rem;
+  color: #59603f;
+}
+.regencia-nido .libro__desc {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.1rem;
+  line-height: 1.4;
+  color: #3f4530;
+}
+
+/* Catálogo: barra del buscador y etiquetas para filtrar */
+.regencia-nido .buscador__campo input,
+.regencia-nido .filtros-toggle {
+  background: #fbf8f1;
+  border: 1px solid #c9a961;
+  border-radius: 0;
+  box-shadow: 0 0 0 3px rgba(251, 248, 241, .9), 0 0 0 4px #e0cf9f, 0 8px 24px rgba(35, 40, 20, .18);
+}
+.regencia-nido .buscador__campo input {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.2rem;
+  color: #2c3320;
+}
+@media (max-width: 480px) { .regencia-nido .buscador__campo input { font-size: 1.05rem; } }
+.regencia-nido .buscador__campo input::placeholder { font-style: italic; color: #7a7f62; }
+.regencia-nido .buscador__campo input:focus { border-color: var(--azul-regencia); outline-color: var(--azul-regencia); }
+.regencia-nido .buscador__limpiar { background: #f1ead6; color: var(--azul-regencia); border-radius: 50%; }
+.regencia-nido .filtros-toggle {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 700;
+  font-size: 1.08rem;
+  color: var(--azul-regencia);
+}
+.regencia-nido .filtros-toggle__estado { font-family: inherit; font-weight: 500; font-size: 1rem; }
+.regencia-nido .filtros-toggle::after { color: var(--oro); }
+.regencia-nido .filtros-toggle:hover { border-color: var(--oro); }
+.regencia-nido .filtros[data-abierto="true"] {
+  background: rgba(251, 248, 241, .98);
+  border: 1px solid #c9a961;
+  border-radius: 0;
+  box-shadow: 0 0 0 3px rgba(251, 248, 241, .95), 0 0 0 4px #e0cf9f, 0 12px 30px rgba(35, 40, 20, .2);
+}
+.regencia-nido .filtros__titulo {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 700;
+  font-size: .92rem;
+  letter-spacing: .18em;
+  color: #8f6c2c;
+}
+.regencia-nido .chip {
+  background: #fff;
+  border-color: #d8c08a;
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 700;
+  font-size: 1rem;
+  color: #4a5130;
+}
+.regencia-nido .chip:hover { border-color: var(--oro); color: var(--azul-regencia); }
+.regencia-nido .chip[aria-pressed="true"] { background: var(--azul-regencia); border-color: var(--azul-regencia); color: #fff; }
+.regencia-nido .resultados-info {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.12rem;
+  color: #2c3320;
+}
+.regencia-nido .sin-resultados {
+  border: 1px solid #c9a961;
+  border-radius: 0;
+  background: #fbf8f1;
+  font-family: "Cormorant Garamond", var(--serif);
+  font-size: 1.15rem;
+}
+
+/* cifras normales (no «de estilo antiguo») en títulos y cuentas */
+.regencia-nido .libro__titulo,
+.regencia-nido .chip,
+.regencia-nido .resultados-info,
+.regencia-nido .modal__caja h2,
+.regencia-nido .recomendacion__titulo { font-variant-numeric: lining-nums tabular-nums; }
+
+/* Ficha de un libro (ventana que se abre al pulsarlo) */
+.regencia-nido .modal__caja {
+  border: 1px solid #c9a961;
+  border-radius: 0;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, .95), transparent 65%),
+    linear-gradient(170deg, #fbfaf4 0%, #f1f3e6 60%, #efebf4 100%);
+  box-shadow: inset 0 0 0 7px #fbf8f1, inset 0 0 0 8px #e0cf9f, 0 20px 50px rgba(30, 34, 20, .35);
+  padding: 2.2rem;
+}
+.regencia-nido .modal__caja h2 {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--azul-regencia);
+}
+.regencia-nido .modal__caja p:not(.antetitulo),
+.regencia-nido .modal__caja .datos-lista dd {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.15rem;
+}
+.regencia-nido .modal__caja .datos-lista dt {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 700;
+  color: #8f6c2c;
+}
+.regencia-nido .modal__cerrar {
+  border-color: #d8c08a;
+  border-radius: 50%;
+  background: #fbf8f1;
+  color: var(--azul-regencia);
+}
+
 /* 404 */
 .regencia-nido .error-404__foto { mix-blend-mode: multiply; }
 .regencia-nido .error-404 .contenedor { text-align: center; }
