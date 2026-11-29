@@ -25,6 +25,8 @@
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3">
 <script>/* Intro: una vez por sesión del navegador, sin cookies (ver iniciarIntro() en script.js) */(function(){try{document.cookie="elnido_intro=; path=/; max-age=0";var s=sessionStorage,l=localStorage,a=Date.now(),v=+l.getItem("elnido-activa")||0;l.setItem("elnido-activa",a);l.removeItem("elnido-ultima-visita");if(!s.getItem("elnido-intro")){s.setItem("elnido-intro","1");if(a-v>9e4&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("con-intro");addEventListener("load",function(){var h=document.documentElement;if(!h.classList.contains("intro-montada"))h.classList.remove("con-intro")})}}}catch(e){}})()</script>
+<link rel="preload" href="fuentes/pinyon-script.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/cormorant-garamond-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 
 <script type="application/ld+json">
@@ -59,7 +61,7 @@
 }
 </script>
 </head>
-<body>
+<body class="pagina-regencia regencia-nido">
 <a class="saltar-a-contenido" href="#contenido">Saltar al contenido</a>
 
 <header class="cabecera">
@@ -96,6 +98,7 @@
       <div>
         <p class="antetitulo">Biblioteca vecinal · Fuentemolinos</p>
         <h1>Un nido de libros en mitad de La Ribera</h1>
+        <img class="adorno-seccion" src="img/adornos/voluta.webp" width="396" height="200" alt="">
         <p class="destacado">Más de mil libros ordenados uno a uno y abiertos a quien quiera llevárselos a casa. Con el carné de la biblioteca, el préstamo es gratis.</p>
         <div class="portada__acciones">
           <a class="boton boton--principal" href="catalogo.html"><svg class="boton__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m16 6 4 14"/><path d="M12 6v14"/><path d="M8 8v12"/><path d="M4 4v16"/></svg><span>Explorar el catálogo</span><svg class="boton__flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
@@ -129,22 +132,26 @@
       <div class="seccion__cabecera">
         <p class="antetitulo">Cómo funciona</p>
         <h2>Tres pasos y ya estás leyendo</h2>
+        <img class="adorno-seccion adorno-ancho" src="img/adornos/coleccion/rubrica.webp" width="900" height="131" alt="">
         <p>Solo necesitas el carné de la biblioteca. El préstamo es gratis.</p>
       </div>
       <div class="rejilla rejilla--3">
-        <article class="tarjeta">
-          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="11" cy="11" r="8" fill="#3fb0ea" stroke="none"/><circle cx="8.5" cy="8.5" r="1.6" fill="#ffffff" stroke="none"/><path d="m21 21-4.3-4.3" stroke="#b8692c" stroke-width="3"/><circle cx="11" cy="11" r="8"/></svg></span>
+        <article class="tarjeta tarjeta--regencia">
+          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="11" cy="11" r="8" fill="#c7b3e6" stroke="none"/><circle cx="8.5" cy="8.5" r="1.6" fill="#ffffff" stroke="none"/><path d="m21 21-4.3-4.3" stroke="#b08a3e" stroke-width="3"/><circle cx="11" cy="11" r="8"/></svg></span>
           <h3>Busca lo que te apetece</h3>
+          <img class="adorno" src="img/adornos/separador.webp" width="560" height="32" alt="">
           <p>Consulta el catálogo desde casa, filtra por tema o por edad y apunta el título que te interese.</p>
         </article>
-        <article class="tarjeta">
-          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M13 4.56v16.16a1 1 0 0 1-1.24.97L5 20V5.56a2 2 0 0 1 1.52-1.94l4-1A2 2 0 0 1 13 4.56Z" fill="#ff7f3f" stroke="none"/><path d="M13 4h3a2 2 0 0 1 2 2v14h-5z" fill="#ffd2b3" stroke="none"/><circle cx="10" cy="12" r="1.3" fill="#ffbe1a" stroke="none"/><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h3"/><path d="M13 20h9"/><path d="M13 4.56v16.16a1 1 0 0 1-1.24.97L5 20V5.56a2 2 0 0 1 1.52-1.94l4-1A2 2 0 0 1 13 4.56Z"/></svg></span>
+        <article class="tarjeta tarjeta--regencia">
+          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M13 4.56v16.16a1 1 0 0 1-1.24.97L5 20V5.56a2 2 0 0 1 1.52-1.94l4-1A2 2 0 0 1 13 4.56Z" fill="#e2bd63" stroke="none"/><path d="M13 4h3a2 2 0 0 1 2 2v14h-5z" fill="#f3e6c4" stroke="none"/><circle cx="10" cy="12" r="1.3" fill="#e2bd63" stroke="none"/><path d="M13 4h3a2 2 0 0 1 2 2v14"/><path d="M2 20h3"/><path d="M13 20h9"/><path d="M13 4.56v16.16a1 1 0 0 1-1.24.97L5 20V5.56a2 2 0 0 1 1.52-1.94l4-1A2 2 0 0 1 13 4.56Z"/></svg></span>
           <h3>Pásate por El Nido</h3>
+          <img class="adorno" src="img/adornos/separador.webp" width="560" height="32" alt="">
           <p>El horario de apertura lo anunciaremos pronto en <a href="contacto.html">Contacto</a>. Cuando abramos, siempre habrá alguien de guardia.</p>
         </article>
-        <article class="tarjeta">
-          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" fill="#ffbe1a" stroke="none"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3l-1.4 1.4-3-3z" fill="#ff5c98" stroke="none"/><path d="M4 16l3 3-4 1z" fill="#ffd9a6" stroke="none"/><path d="M12 20h9" stroke="#3fae22" stroke-width="2"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+        <article class="tarjeta tarjeta--regencia">
+          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" fill="#e2bd63" stroke="none"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3l-1.4 1.4-3-3z" fill="#c7b3e6" stroke="none"/><path d="M4 16l3 3-4 1z" fill="#f3e6c4" stroke="none"/><path d="M12 20h9" stroke="#8b9455" stroke-width="2"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
           <h3>Apúntalo y llévatelo</h3>
+          <img class="adorno" src="img/adornos/separador.webp" width="560" height="32" alt="">
           <p>Enseña tu carné y anotamos el préstamo, sin pagar nada. Tienes un mes para devolverlo, ampliable si lo pides.</p>
         </article>
       </div>
@@ -156,27 +163,32 @@
       <div class="seccion__cabecera">
         <p class="antetitulo">Qué vas a encontrar</p>
         <h2>De los cuentos de siempre a la enciclopedia del bricolaje</h2>
+        <img class="adorno-seccion adorno-cenefa" src="img/adornos/coleccion/cenefa-hojas-3.webp" width="900" height="135" alt="">
         <p>El fondo se ha formado con donaciones, así que es tan variado como el pueblo: álbumes ilustrados, novela negra, recetarios, clásicos, cómic y bastante libro raro.</p>
       </div>
       <div class="rejilla rejilla--4">
-        <a class="tarjeta tarjeta--enlazada" href="catalogo.html">
-          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10" fill="#ffbe1a" stroke="none"/><circle cx="7.2" cy="13.2" r="1.5" fill="#ff5c98" stroke="none"/><circle cx="16.8" cy="13.2" r="1.5" fill="#ff5c98" stroke="none"/><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01"/><path d="M15 9h.01"/></svg></span>
+        <a class="tarjeta tarjeta--enlazada tarjeta--regencia" href="catalogo.html">
+          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10" fill="#e2bd63" stroke="none"/><circle cx="7.2" cy="13.2" r="1.5" fill="#c7b3e6" stroke="none"/><circle cx="16.8" cy="13.2" r="1.5" fill="#c7b3e6" stroke="none"/><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01"/><path d="M15 9h.01"/></svg></span>
           <h3>Infantil</h3>
+          <img class="adorno" src="img/adornos/separador.webp" width="560" height="32" alt="">
           <p>Primeras lecturas y cuentos clásicos para leer en voz alta.</p>
         </a>
-        <a class="tarjeta tarjeta--enlazada" href="catalogo.html">
-          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z" fill="#3fb0ea" stroke="none"/><path d="M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6z" fill="#5cc13a" stroke="none"/><path d="M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 10h8"/><path d="M8 18h8"/><path d="M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6"/><path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg></span>
+        <a class="tarjeta tarjeta--enlazada tarjeta--regencia" href="catalogo.html">
+          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z" fill="#c7b3e6" stroke="none"/><path d="M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6z" fill="#b5bf7a" stroke="none"/><path d="M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 10h8"/><path d="M8 18h8"/><path d="M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6"/><path d="M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg></span>
           <h3>Juvenil</h3>
+          <img class="adorno" src="img/adornos/separador.webp" width="560" height="32" alt="">
           <p>Aventura, fantasía y lecturas de instituto que aguantan bien la relectura.</p>
         </a>
-        <a class="tarjeta tarjeta--enlazada" href="catalogo.html">
-          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v15H6.5A2.5 2.5 0 0 0 4 19.5z" fill="#9a62ff" stroke="none"/><path d="M6.5 17H20v5H6.5a2.5 2.5 0 0 1 0-5z" fill="#ffffff" stroke="none"/><path d="M14 2h3v7l-1.5-1.2L14 9z" fill="#f23b2e" stroke="none"/><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
+        <a class="tarjeta tarjeta--enlazada tarjeta--regencia" href="catalogo.html">
+          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v15H6.5A2.5 2.5 0 0 0 4 19.5z" fill="#a98bd8" stroke="none"/><path d="M6.5 17H20v5H6.5a2.5 2.5 0 0 1 0-5z" fill="#ffffff" stroke="none"/><path d="M14 2h3v7l-1.5-1.2L14 9z" fill="#b08a3e" stroke="none"/><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></span>
           <h3>Narrativa adulta</h3>
+          <img class="adorno" src="img/adornos/separador.webp" width="560" height="32" alt="">
           <p>Novela, clásicos, misterio y relatos: el grueso del fondo del pueblo.</p>
         </a>
-        <a class="tarjeta tarjeta--enlazada" href="catalogo.html">
-          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Z" fill="#c2ccd6" stroke="none"/><path d="M3 9c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2z" fill="#ff7f3f" stroke="none"/><path d="M7 11v11" stroke="#b8692c" stroke-width="2.2"/><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v9"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span>
+        <a class="tarjeta tarjeta--enlazada tarjeta--regencia" href="catalogo.html">
+          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Z" fill="#d4dbb4" stroke="none"/><path d="M3 9c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2z" fill="#e2bd63" stroke="none"/><path d="M7 11v11" stroke="#b08a3e" stroke-width="2.2"/><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v9"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg></span>
           <h3>Práctica y consulta</h3>
+          <img class="adorno" src="img/adornos/separador.webp" width="560" height="32" alt="">
           <p>Cocina, huerto, manualidades, salud y enciclopedias para resolver dudas.</p>
         </a>
       </div>
@@ -186,12 +198,15 @@
   <section class="seccion">
     <div class="contenedor contenedor--estrecho">
       <div class="seccion__cabecera">
+        <img class="vineta" src="img/adornos/coleccion/pelicano-nido.webp" width="573" height="600" alt="">
         <p class="antetitulo">El proyecto</p>
         <h2>Un pueblo pequeño con una biblioteca grande</h2>
+        <img class="adorno-seccion" src="img/adornos/voluta.webp" width="396" height="200" alt="">
       </div>
       <p>El Nido nació de una idea sencilla: crear una biblioteca en Fuentemolinos que fuera también un punto de encuentro cultural. Un espacio vivo para leer, compartir historias y despertar la imaginación, pensado en los niños y las niñas como protagonistas, pero abierto de par en par para todas las personas.</p>
       <p>El fondo pasa de los mil títulos y sigue creciendo. Cada ficha guarda quién cedió el libro, porque esa parte también es la historia del pueblo.</p>
       <p><a class="boton boton--secundario" href="actividades.html"><svg class="boton__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg><span>Ver las actividades del año</span><svg class="boton__flecha" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+      <img class="remate" src="img/adornos/pina.webp" width="297" height="200" alt="">
     </div>
   </section>
 

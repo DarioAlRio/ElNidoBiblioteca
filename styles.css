@@ -810,7 +810,7 @@ main { position: relative; z-index: 1; }
 
 /* Preguntas frecuentes: papel pintado de damasco muy tenue (el jarrón
    de flores de la colección repetido al tresbolillo) y ficha lateral */
-.regencia-nido main {
+.regencia-nido:not(.fondo-foto) main {
   background:
     radial-gradient(ellipse 46% 70% at 50% 32%, var(--fondo) 35%, rgba(241, 243, 232, 0) 100%),
     url("img/adornos/damasco.webp") center top / 180px 200px repeat,
@@ -868,6 +868,104 @@ main { position: relative; z-index: 1; }
   .faq-lateral { max-width: 520px; margin-inline: auto; width: 100%; }
   .faq-rejilla { max-width: 780px; }
 }
+
+/* Estilo Regencia en toda la web con los colores de El Nido
+   (body.pagina-regencia.regencia-nido) */
+.regencia-nido .tarjeta--regencia {
+  color: #3f4530;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, .8), transparent 60%),
+    radial-gradient(circle at 15% 85%, rgba(233, 226, 245, .85), transparent 45%),
+    radial-gradient(circle at 85% 90%, rgba(217, 229, 189, .7), transparent 40%),
+    linear-gradient(160deg, #eef2e2 0%, #e4ebd3 50%, #ebe6f1 100%);
+  background-color: #e8eddb;
+  box-shadow: 0 0 0 5px #fbf8f1, 0 0 0 6px #d8c08a, 0 10px 30px rgba(52, 64, 38, .14);
+}
+.regencia-nido .tarjeta--regencia h2,
+.regencia-nido .tarjeta--regencia h3 {
+  font-family: "Pinyon Script", var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.1rem, 5vw, 2.6rem);
+  line-height: 1.15;
+  letter-spacing: 0;
+  color: var(--azul-regencia);
+  margin-bottom: 0;
+}
+.regencia-nido .tarjeta--regencia .tarjeta__icono { color: var(--azul-regencia); }
+.regencia-nido .tarjeta--regencia p,
+.regencia-nido .tarjeta--regencia ul,
+.regencia-nido .tarjeta--regencia dl,
+.regencia-nido main .seccion > .contenedor > ul { color: #3f4530; }
+.regencia-nido .tarjeta--regencia p { font-size: 1.2rem; }
+.regencia-nido .tarjeta--regencia a:not(.boton) { color: var(--azul-regencia); }
+.regencia-nido .tarjeta--regencia .datos-lista {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.15rem;
+}
+.regencia-nido a.tarjeta--regencia { text-decoration: none; }
+.regencia-nido a.tarjeta--regencia:hover { transform: translateY(-3px); }
+/* textos bajo los títulos de sección */
+.regencia-nido .seccion__cabecera > p:not(.antetitulo):not(.destacado) {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.22rem;
+  line-height: 1.5;
+  color: #3f4530;
+}
+.regencia-nido .portada h1 { font-size: clamp(2.6rem, 5.2vw, 3.9rem); }
+.regencia-nido .adorno-ancho { width: 190px; }
+.regencia-nido .adorno-cenefa { width: min(300px, 80%); margin-bottom: 1.3rem; }
+.regencia-nido .adorno-linea { display: block; width: 200px; height: auto; margin: .2rem 0 1.2rem; }
+.pagina-regencia .contenedor--estrecho > .seccion__cabecera .vineta { margin-inline: auto; }
+.regencia-nido .seccion__cabecera .vineta[src*="pelicano"] { width: 96px; }
+/* cabeceras con foto y secciones alternas en salvia en vez de azul */
+.regencia-nido .cabecera-foto {
+  background:
+    linear-gradient(90deg, rgba(241, 243, 232, .97) 0%, rgba(241, 243, 232, .92) 42%, rgba(228, 235, 211, .4) 74%, rgba(228, 235, 211, .1) 100%),
+    var(--foto) 70% center / cover no-repeat;
+}
+@media (max-width: 760px) {
+  .regencia-nido .cabecera-foto {
+    background:
+      linear-gradient(180deg, rgba(241, 243, 232, .95) 0%, rgba(241, 243, 232, .88) 60%, rgba(228, 235, 211, .6) 100%),
+      var(--foto) 75% center / cover no-repeat;
+  }
+}
+.regencia-nido .seccion--alt {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, .6), transparent 60%),
+    linear-gradient(170deg, rgba(228, 235, 211, .92), rgba(235, 230, 241, .92));
+}
+/* Aviso legal */
+.regencia-nido .legal-cuerpo h2 {
+  font-family: "Pinyon Script", var(--serif);
+  font-weight: 400;
+  font-size: clamp(2.2rem, 5vw, 2.8rem);
+  letter-spacing: 0;
+  color: var(--azul-regencia);
+  margin-bottom: 0;
+}
+.regencia-nido .legal-cuerpo h3 {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.4rem;
+  color: var(--azul-regencia);
+}
+.regencia-nido .legal-cuerpo li,
+.regencia-nido .legal-cuerpo .datos-lista {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.15rem;
+  color: #3f4530;
+}
+/* Catálogo: la cabecera va sobre la foto, así que el texto más oscuro */
+.regencia-nido.fondo-foto .seccion__cabecera > p:not(.antetitulo) { color: #2c3320; }
+.regencia-nido.fondo-foto .antetitulo { color: #7d5f22; }
+/* 404 */
+.regencia-nido .error-404__foto { mix-blend-mode: multiply; }
+.regencia-nido .error-404 .contenedor { text-align: center; }
+.regencia-nido .error-404 .adorno-seccion { margin-inline: auto; }
 
 /* «¿Cómo participar?»: lista centrada con un rombo dorado en vez de punto */
 .tarjeta--regencia ul {

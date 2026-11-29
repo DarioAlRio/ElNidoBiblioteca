@@ -26,6 +26,8 @@
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3">
 <script>/* Intro: una vez por sesión del navegador, sin cookies (ver iniciarIntro() en script.js) */(function(){try{document.cookie="elnido_intro=; path=/; max-age=0";var s=sessionStorage,l=localStorage,a=Date.now(),v=+l.getItem("elnido-activa")||0;l.setItem("elnido-activa",a);l.removeItem("elnido-ultima-visita");if(!s.getItem("elnido-intro")){s.setItem("elnido-intro","1");if(a-v>9e4&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("con-intro");addEventListener("load",function(){var h=document.documentElement;if(!h.classList.contains("intro-montada"))h.classList.remove("con-intro")})}}}catch(e){}})()</script>
+<link rel="preload" href="fuentes/pinyon-script.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/cormorant-garamond-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 
 <script type="application/ld+json">
@@ -44,7 +46,7 @@
 }
 </script>
 </head>
-<body>
+<body class="pagina-regencia regencia-nido">
 <a class="saltar-a-contenido" href="#contenido">Saltar al contenido</a>
 
 <header class="cabecera">
@@ -79,9 +81,11 @@
     <div class="contenedor contenedor--estrecho legal-cuerpo">
       <p class="antetitulo">Información legal</p>
       <h1>Aviso legal, privacidad y cookies</h1>
+      <img class="adorno-seccion" src="img/adornos/voluta.webp" width="396" height="200" alt="">
       <p class="destacado">Esta web es un catálogo informativo. No vende nada, no tiene formularios y no recoge datos de quien la visita.</p>
 
       <h2 id="aviso-legal">Aviso legal</h2>
+      <img class="adorno-linea" src="img/adornos/coleccion/linea-rombo.webp" width="900" height="55" alt="">
 
       <h3>Titular del sitio web</h3>
       <p>En cumplimiento del artículo 10 de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico (LSSI-CE), se informa de los datos del titular:</p>
@@ -117,6 +121,7 @@
       <p>Esta relación se rige por la legislación española. Para cualquier controversia serán competentes los juzgados y tribunales del domicilio del titular, salvo que la normativa de consumidores establezca otro fuero.</p>
 
       <h2 id="privacidad">Política de privacidad</h2>
+      <img class="adorno-linea" src="img/adornos/coleccion/linea-rombo.webp" width="900" height="55" alt="">
 
       <h3>Qué datos se recogen a través de la web</h3>
       <p><strong>Ninguno.</strong> Este sitio no tiene formularios de contacto, ni registro de usuarios, ni suscripción a boletines, ni herramientas de analítica o publicidad. La navegación no genera ningún perfil ni se comparte con terceros.</p>
@@ -143,6 +148,7 @@
       <p>Para las actividades dirigidas a menores de 14 años se solicita autorización de quien ejerza la patria potestad o tutela, siempre en papel y en la propia biblioteca.</p>
 
       <h2 id="cookies">Política de cookies</h2>
+      <img class="adorno-linea" src="img/adornos/coleccion/linea-rombo.webp" width="900" height="55" alt="">
 
       <h3>Esta web no utiliza cookies</h3>
       <p>No se instalan cookies propias ni de terceros, ni de analítica, ni publicitarias, ni de redes sociales. Tampoco se emplean balizas web, huellas digitales del navegador ni ninguna otra técnica de seguimiento. Por eso no verás ningún banner de consentimiento: no hay nada que consentir.</p>
@@ -160,6 +166,7 @@
       <p style="margin-top:2.5rem;font-size:.9rem;color:var(--texto-suave)">Última actualización: julio de 2026.</p>
 
       <p style="margin-top:2rem"><a class="boton boton--secundario" href="index.html"><svg class="boton__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg><span>Volver al inicio</span></a></p>
+      <img class="remate" src="img/adornos/pina.webp" width="297" height="200" alt="">
     </div>
   </section>
 </main>

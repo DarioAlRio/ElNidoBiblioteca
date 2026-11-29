@@ -25,6 +25,8 @@
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48x48.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3">
 <script>/* Intro: una vez por sesión del navegador, sin cookies (ver iniciarIntro() en script.js) */(function(){try{document.cookie="elnido_intro=; path=/; max-age=0";var s=sessionStorage,l=localStorage,a=Date.now(),v=+l.getItem("elnido-activa")||0;l.setItem("elnido-activa",a);l.removeItem("elnido-ultima-visita");if(!s.getItem("elnido-intro")){s.setItem("elnido-intro","1");if(a-v>9e4&&!matchMedia("(prefers-reduced-motion: reduce)").matches){document.documentElement.classList.add("con-intro");addEventListener("load",function(){var h=document.documentElement;if(!h.classList.contains("intro-montada"))h.classList.remove("con-intro")})}}}catch(e){}})()</script>
+<link rel="preload" href="fuentes/pinyon-script.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fuentes/cormorant-garamond-500.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 
 <script type="application/ld+json">
@@ -59,7 +61,7 @@
 }
 </script>
 </head>
-<body>
+<body class="pagina-regencia regencia-nido">
 <a class="saltar-a-contenido" href="#contenido">Saltar al contenido</a>
 
 <header class="cabecera">
@@ -95,6 +97,7 @@
       <div class="seccion__cabecera">
         <p class="antetitulo">Dónde y cuándo</p>
         <h1>Pásate por El Nido</h1>
+        <img class="adorno-seccion" src="img/adornos/voluta.webp" width="396" height="200" alt="">
         <p class="destacado">Estamos en el centro de Fuentemolinos, a un paso de la iglesia. No hace falta avisar: si está abierto, se entra.</p>
       </div>
     </div>
@@ -104,9 +107,10 @@
     <div class="contenedor">
 
       <div class="rejilla rejilla--3">
-        <article class="tarjeta">
-          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" fill="#f23b2e" stroke="none"/><circle cx="12" cy="10" r="3" fill="#ffffff" stroke="none"/><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+        <article class="tarjeta tarjeta--regencia">
+          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" fill="#b08a3e" stroke="none"/><circle cx="12" cy="10" r="3" fill="#ffffff" stroke="none"/><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
           <h2>Dirección</h2>
+          <img class="adorno" src="img/adornos/separador.webp" width="560" height="32" alt="">
           <p>
             <a href="https://www.google.com/maps/search/?api=1&amp;query=41.604349%2C-3.850118" target="_blank" rel="noopener">
               Calle La Iglesia, 4<br>09453 Fuentemolinos (Burgos)
@@ -115,16 +119,18 @@
           <p style="font-size:.88rem;color:var(--texto-suave)">Hay sitio para aparcar en la plaza, a cincuenta metros.</p>
         </article>
 
-        <article class="tarjeta">
-          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10" fill="#ffbe1a" stroke="none"/><circle cx="12" cy="12" r="7.2" fill="#fff1bf" stroke="none"/><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2" stroke="#e0480f" stroke-width="2"/></svg></span>
+        <article class="tarjeta tarjeta--regencia">
+          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><circle cx="12" cy="12" r="10" fill="#e2bd63" stroke="none"/><circle cx="12" cy="12" r="7.2" fill="#f3e6c4" stroke="none"/><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2" stroke="#b08a3e" stroke-width="2"/></svg></span>
           <h2>Horario</h2>
+          <img class="adorno" src="img/adornos/separador.webp" width="560" height="32" alt="">
           <p><strong>Por confirmar.</strong> Todavía estamos definiendo los días y las horas de apertura.</p>
           <p style="font-size:.88rem;color:var(--texto-suave);margin-top:1rem">En cuanto esté, lo publicaremos aquí y en Instagram. Mientras tanto, llámanos o escríbenos.</p>
         </article>
 
-        <article class="tarjeta">
-          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2" fill="#3fb0ea" stroke="none"/><path d="M2.6 5.2 12 11.2l9.4-6A2 2 0 0 0 20 4H4a2 2 0 0 0-1.4 1.2z" fill="#ff5c98" stroke="none"/><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
+        <article class="tarjeta tarjeta--regencia">
+          <span class="tarjeta__icono" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect width="20" height="16" x="2" y="4" rx="2" fill="#c7b3e6" stroke="none"/><path d="M2.6 5.2 12 11.2l9.4-6A2 2 0 0 0 20 4H4a2 2 0 0 0-1.4 1.2z" fill="#c7b3e6" stroke="none"/><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg></span>
           <h2>Escríbenos</h2>
+          <img class="adorno" src="img/adornos/separador.webp" width="560" height="32" alt="">
           <dl class="datos-lista">
             <dt>Teléfono</dt>
             <dd><a href="tel:+34657882581">657 88 25 81</a></dd>
@@ -149,6 +155,7 @@
       <div class="seccion__cabecera">
         <p class="antetitulo">Para qué escribirnos</p>
         <h2>Cosas que se resuelven con un correo</h2>
+        <img class="adorno-seccion" src="img/adornos/voluta.webp" width="396" height="200" alt="">
       </div>
       <ul>
         <li><strong>Buscar un título concreto.</strong> Si no lo encuentras en el <a href="catalogo.html">catálogo</a>, dinos cuál es y te confirmamos si lo tenemos o lo apuntamos en la lista de deseos.</li>
@@ -162,6 +169,7 @@
         <a class="boton boton--secundario" href="tel:+34657882581"><svg class="boton__icono" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span>Llamar por teléfono</span></a>
       </p>
       <p style="font-size:.88rem;color:var(--texto-suave)">No usamos formularios web: escribirnos directamente evita que tus datos pasen por ningún intermediario. Lo que nos cuentes se queda en el correo de la biblioteca.</p>
+      <img class="remate" src="img/adornos/pina.webp" width="297" height="200" alt="">
     </div>
   </section>
 </main>
