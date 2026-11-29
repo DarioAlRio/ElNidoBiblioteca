@@ -787,6 +787,27 @@ main { position: relative; z-index: 1; }
   .pagina-regencia .acordeon__boton { font-size: 1.2rem; }
 }
 
+/* PRUEBA en Preguntas frecuentes: el estilo Regencia con los colores de
+   El Nido (morado, verde oliva/salvia y dorado) en lugar de azul y rosa */
+.pagina-regencia.regencia-nido {
+  --fondo: #f1f3e8;
+  --fondo-alt: #e4ebd3;
+  --azul-regencia: #4d2f78;   /* el «azul» pasa a morado profundo */
+}
+.regencia-nido .destacado,
+.regencia-nido main .seccion > .contenedor > p,
+.regencia-nido .acordeon__panel p { color: #3f4530; }
+.regencia-nido .acordeon {
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, .8), transparent 60%),
+    radial-gradient(circle at 15% 85%, rgba(233, 226, 245, .85), transparent 45%),
+    radial-gradient(circle at 85% 90%, rgba(217, 229, 189, .7), transparent 40%),
+    linear-gradient(160deg, #eef2e2 0%, #e4ebd3 50%, #ebe6f1 100%);
+  background-color: #e8eddb;
+}
+.regencia-nido .acordeon__item { border-bottom-color: rgba(139, 148, 85, .35); }
+.regencia-nido .boton--principal:hover { background: #3a2160; border-color: #3a2160; }
+
 /* «¿Cómo participar?»: lista centrada con un rombo dorado en vez de punto */
 .tarjeta--regencia ul {
   list-style: none;
