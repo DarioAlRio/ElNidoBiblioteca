@@ -1300,6 +1300,9 @@ main { position: relative; z-index: 1; }
   .regencia-nido .estado__linea { font-size: .74rem; }
 }
 
+/* logo de la cabecera: el pelícano dorado en su nido */
+.marca__icono { object-fit: contain; }
+
 /* Pie de página de época: oliva profundo con oro */
 /* sin hueco entre el estampado y el pie: el margen pasa a ser relleno de main */
 /* si la página acaba en una sección de color (Contacto), esa sección toca el
