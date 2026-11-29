@@ -1324,6 +1324,8 @@ main { position: relative; z-index: 1; }
   background: url("img/adornos/coleccion/pelicano-nido.webp") center / contain no-repeat;
   opacity: .95;
 }
+.regencia-nido .pie__marca { gap: .8rem; }
+.regencia-nido .pie__marca img { width: 72px; height: 72px; }
 .regencia-nido .pie__marca span {
   font-family: "Pinyon Script", var(--serif);
   font-weight: 400;
