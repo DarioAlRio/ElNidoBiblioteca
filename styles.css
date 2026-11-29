@@ -1214,6 +1214,124 @@ main { position: relative; z-index: 1; }
   color: var(--azul-regencia);
 }
 
+/* Cabecera y menú de época */
+.regencia-nido .cabecera {
+  background: rgba(251, 248, 241, .97);
+  border-bottom: 1px solid #d8c08a;
+  box-shadow: 0 3px 0 rgba(251, 248, 241, .97), 0 4px 0 #e4d6b2, 0 8px 18px rgba(52, 64, 38, .08);
+}
+.regencia-nido .marca__nombre {
+  font-family: "Pinyon Script", var(--serif);
+  font-weight: 400;
+  font-size: 1.85rem;
+  letter-spacing: 0;
+  line-height: 1;
+  color: var(--azul-regencia);
+}
+.regencia-nido .marca__lugar {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 700;
+  font-size: .74rem;
+  letter-spacing: .2em;
+  color: #8f6c2c;
+}
+.regencia-nido .nav__enlace {
+  position: relative;
+  border-radius: 0;
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 700;
+  font-size: 1.14rem;
+  color: #4a5130;
+  background: none;
+}
+.regencia-nido .nav__enlace::after {      /* filete dorado con rombo al centro */
+  content: "";
+  position: absolute;
+  left: .8rem;
+  right: .8rem;
+  bottom: .22rem;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--oro) 30%, var(--oro) 70%, transparent);
+  opacity: 0;
+  transform: scaleX(.4);
+  transition: opacity var(--transicion), transform var(--transicion);
+}
+.regencia-nido .nav__enlace:hover { background: none; color: var(--azul-regencia); }
+.regencia-nido .nav__enlace:hover::after { opacity: .7; transform: none; }
+.regencia-nido .nav__enlace[aria-current="page"] { background: none; color: var(--azul-regencia); }
+.regencia-nido .nav__enlace[aria-current="page"]::after { opacity: 1; transform: none; }
+.regencia-nido .nav__enlace[aria-current="page"]::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: calc(.22rem - 2.5px);
+  width: 6px;
+  height: 6px;
+  margin-left: -3px;
+  background: var(--oro);
+  transform: rotate(45deg);
+}
+.regencia-nido .menu-boton { background: #fbf8f1; border-color: #d8c08a; border-radius: 0; }
+.regencia-nido .menu-boton__barra { background: var(--azul-regencia); }
+@media (max-width: 480px) {
+  .regencia-nido .marca__nombre { font-size: 1.55rem; }
+  .regencia-nido .marca__lugar { font-size: .62rem; letter-spacing: .12em; }
+}
+@media (max-width: 860px) {
+  .regencia-nido .nav {
+    background: #fbf8f1;
+    border-bottom: 1px solid #d8c08a;
+    box-shadow: 0 3px 0 #fbf8f1, 0 4px 0 #e4d6b2, 0 16px 30px rgba(52, 64, 38, .18);
+  }
+  .regencia-nido .nav__enlace { font-size: 1.3rem; text-align: center; border-bottom: 1px solid rgba(176, 138, 62, .25); }
+  .regencia-nido .nav__enlace::after { left: 35%; right: 35%; }
+}
+
+/* Pie de página de época: oliva profundo con oro */
+.regencia-nido .pie {
+  border-top: 1px solid var(--oro);
+  box-shadow: inset 0 4px 0 #2c3320, inset 0 5px 0 rgba(176, 138, 62, .55);
+}
+.regencia-nido .pie::before {           /* voluta dorada que abre el pie */
+  content: "";
+  display: block;
+  width: 120px;
+  height: 61px;
+  margin: -.6rem auto 1.8rem;
+  background: url("img/adornos/voluta.webp") center / contain no-repeat;
+  opacity: .9;
+}
+.regencia-nido .pie__marca span {
+  font-family: "Pinyon Script", var(--serif);
+  font-weight: 400;
+  font-size: 2.1rem;
+  color: #f1e4bd;
+}
+.regencia-nido .pie__titulo {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: .22em;
+  color: #d1ab5c;
+}
+.regencia-nido .pie__texto,
+.regencia-nido .pie__lista {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.15rem;
+  line-height: 1.45;
+}
+.regencia-nido .pie__texto { color: #dfe4cc; }
+.regencia-nido .pie a { text-decoration-color: rgba(209, 171, 92, .5); }
+.regencia-nido .pie a:hover { color: #f1e4bd; text-decoration-color: #d1ab5c; }
+.regencia-nido .pie__base {
+  border-top: 1px solid rgba(209, 171, 92, .3);
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  font-size: 1.02rem;
+  color: #b9bf9a;
+}
+
 /* 404 */
 .regencia-nido .error-404__foto { mix-blend-mode: multiply; }
 .regencia-nido .error-404 .contenedor { text-align: center; }
