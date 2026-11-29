@@ -568,6 +568,11 @@ main { position: relative; z-index: 1; }
   font-weight: 500; font-style: italic; font-display: block;
 }
 @font-face {
+  font-family: "Cormorant Garamond";
+  src: url("fuentes/cormorant-garamond-700.woff2") format("woff2");
+  font-weight: 700; font-style: normal; font-display: block;
+}
+@font-face {
   font-family: "Pinyon Script";
   src: url("fuentes/pinyon-script.woff2") format("woff2");
   font-weight: 400; font-style: normal; font-display: block;
@@ -656,12 +661,13 @@ main { position: relative; z-index: 1; }
 }
 .pagina-regencia main h1 { font-size: clamp(2.7rem, 6.5vw, 4.4rem); margin-bottom: .2rem; }
 .pagina-regencia main .seccion > .contenedor > .seccion__cabecera h2 { font-size: clamp(2.4rem, 5.5vw, 3.4rem); margin-bottom: .2rem; }
-.pagina-regencia .antetitulo {
+.pagina-regencia .antetitulo,
+.pagina-regencia main .seccion > .contenedor > p.antetitulo {
   font-family: "Cormorant Garamond", var(--serif);
-  font-weight: 500;
-  font-size: .95rem;
-  letter-spacing: .26em;
-  color: #9a7633;
+  font-weight: 700;
+  font-size: 1.02rem;
+  letter-spacing: .24em;
+  color: #8f6c2c;
 }
 .pagina-regencia .destacado,
 .pagina-regencia main .seccion > .contenedor > p,
