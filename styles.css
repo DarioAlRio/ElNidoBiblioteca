@@ -2253,3 +2253,29 @@ html.intro-montada::before { display: none; }
 }
 .error-404__enlaces { color: var(--texto-suave); }
 .error-404__foto { width: 100%; max-width: 640px; margin: 2rem auto 0; opacity: .9; }
+
+/* PRUEBA: títulos sin letra cursiva (Pinyon Script queda solo en el nombre
+   «El Nido» de la cabecera y del pie). Para volver a la cursiva basta con
+   borrar este bloque. */
+.pagina-regencia main h1,
+.pagina-regencia main .seccion > .contenedor > .seccion__cabecera h2,
+.regencia-nido .tarjeta--regencia h2,
+.regencia-nido .tarjeta--regencia h3,
+.regencia-nido .faq-lateral h2,
+.regencia-nido .legal-cuerpo h2 {
+  font-family: "Cormorant Garamond", var(--serif);
+  font-weight: 500;
+  letter-spacing: .005em;
+  line-height: 1.12;
+}
+.pagina-regencia main h1 { font-size: clamp(2.3rem, 5vw, 3.5rem); }
+.regencia-nido .portada h1 { font-size: clamp(2.2rem, 4.4vw, 3.2rem); }
+.pagina-regencia main .seccion > .contenedor > .seccion__cabecera h2 { font-size: clamp(2rem, 4.2vw, 2.75rem); }
+.regencia-nido .tarjeta--regencia h2,
+.regencia-nido .tarjeta--regencia h3 { font-size: clamp(1.6rem, 3.4vw, 1.95rem); margin-bottom: .15rem; }
+.regencia-nido .faq-lateral h2 { font-size: 1.85rem; }
+.regencia-nido .legal-cuerpo h2 { font-size: clamp(1.8rem, 4vw, 2.2rem); }
+/* y sin cursiva en autores ni en el texto de ejemplo del buscador */
+.regencia-nido .recomendacion__autor,
+.regencia-nido .libro__autor,
+.regencia-nido .buscador__campo input::placeholder { font-style: normal; }
