@@ -583,7 +583,7 @@ main { position: relative; z-index: 1; }
   background:
     radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, .85), transparent 60%),
     radial-gradient(circle at 15% 85%, rgba(232, 214, 240, .7), transparent 45%),
-    radial-gradient(circle at 85% 90%, rgba(250, 225, 232, .6), transparent 40%),
+    radial-gradient(circle at 85% 90%, rgba(190, 198, 140, .55), transparent 40%),
     linear-gradient(160deg, #e6eef9 0%, #dfe8f6 45%, #ece5f4 100%);
   background-color: #e3ebf7;
   box-shadow: 0 0 0 5px #fbf8f1, 0 0 0 6px #d8c08a, 0 10px 30px rgba(52, 64, 107, .16);
