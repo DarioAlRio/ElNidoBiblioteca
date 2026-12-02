@@ -268,6 +268,12 @@ p  { margin: 0 0 1em; }
   .marca__lugar { display: none; }
 }
 .estado, .menu-boton { flex-shrink: 0; }
+/* El cartel ocupa siempre lo que mide plegado: al alargarse se extiende por
+   encima del hueco libre y no mueve el menú (la copia invisible guarda el sitio) */
+.estado-hueco { position: relative; display: inline-flex; margin-right: auto; flex-shrink: 0; }
+.estado-hueco > .estado { margin-right: 0; }
+.estado-hueco > .estado:first-child { position: absolute; left: 0; top: 0; z-index: 2; width: max-content; }
+.estado--sombra { visibility: hidden; pointer-events: none; }
 .marca__texto { display: flex; flex-direction: column; line-height: 1.05; }
 .marca__nombre {
   font-family: var(--serif);
@@ -2291,4 +2297,10 @@ html.intro-montada::before { display: none; }
   text-transform: uppercase;
   color: #8f6c2c;
   text-shadow: 0 0 2px #f1efe8, 0 0 4px #f1efe8;
+}
+
+/* Entre 861 y 999 px el menú completo deja poco hueco: el cartel no se alarga
+   para no tapar «Inicio» (solo cambia de color al pasar el ratón) */
+@media (min-width: 861px) and (max-width: 999px) {
+  .estado-hueco > .estado:hover .estado__mas { max-width: 0; opacity: 0; margin-left: -.5rem; }
 }

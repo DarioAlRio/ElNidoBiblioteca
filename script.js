@@ -1073,7 +1073,7 @@
       Array.prototype.forEach.call(carteles, function (c) {
         c.className = 'estado ' + (e.abierto ? 'estado--abierto' : 'estado--cerrado');
         // Al pasar el ratón, la pastilla se alarga y enseña este texto
-        var mas = e.linea ? 'Ver horario y contacto' : (e.abierto ? 'Ver horario y contacto' : 'Horario por confirmar');
+        var mas = 'Ver horario';
         c.innerHTML = '<span class="estado__texto"><span class="estado__titulo">' +
           (e.abierto ? 'Abierto' : 'Cerrado') + '</span>' +
           (e.linea ? '<span class="estado__linea">' + escapar(e.linea) + '</span>' : '') + '</span>' +
@@ -1083,6 +1083,20 @@
         c.removeAttribute('title');
         c.setAttribute('aria-label', e.detalle + '. Ver horario y contacto');
         c.hidden = false;
+        // Hueco fijo con una copia invisible de la pastilla plegada: al alargarse,
+        // la de verdad se extiende por encima sin empujar el menú.
+        var hueco = c.parentNode;
+        if (!hueco.classList.contains('estado-hueco')) {
+          hueco = document.createElement('span');
+          hueco.className = 'estado-hueco';
+          c.parentNode.insertBefore(hueco, c);
+          hueco.appendChild(c);
+          hueco.appendChild(document.createElement('span'));
+        }
+        var sombra = hueco.lastChild;
+        sombra.className = c.className + ' estado--sombra';
+        sombra.setAttribute('aria-hidden', 'true');
+        sombra.innerHTML = c.innerHTML;
       });
     }
     pintar();
