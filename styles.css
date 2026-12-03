@@ -197,7 +197,6 @@ p  { margin: 0 0 1em; }
   white-space: nowrap;
   transition: transform var(--transicion), background var(--transicion);
 }
-.estado:hover { transform: translateY(-1px); }
 .estado::before {
   content: "";
   flex: none;
@@ -508,13 +507,13 @@ main { position: relative; z-index: 1; }
   color: #fff;
   box-shadow: var(--sombra);
 }
-.boton--principal:hover { background: var(--acento-osc); color: #fff; transform: translateY(-1px); }
+.boton--principal:hover { background: var(--acento-osc); color: #fff; }
 .boton--secundario {
   background: var(--superficie);
   border-color: var(--borde-fuerte);
   color: var(--texto);
 }
-.boton--secundario:hover { border-color: var(--acento); color: var(--acento-osc); transform: translateY(-1px); }
+.boton--secundario:hover { border-color: var(--acento); color: var(--acento-osc); }
 .boton--fantasma {
   background: transparent;
   border-color: var(--borde-fuerte);
@@ -902,13 +901,14 @@ main { position: relative; z-index: 1; }
 .regencia-nido .tarjeta--regencia h3 {
   font-family: "Pinyon Script", var(--serif);
   font-weight: 400;
-  font-size: clamp(2.1rem, 5vw, 2.6rem);
+  font-size: clamp(1.8rem, 3vw, 2.1rem);
   line-height: 1.15;
   letter-spacing: 0;
   color: var(--azul-regencia);
-  margin-bottom: 0;
+  margin-bottom: .6rem;
 }
-.regencia-nido .tarjeta--regencia .tarjeta__icono { color: var(--azul-regencia); }
+/* iconos de línea en un solo color: el dorado oscuro del medallón */
+.regencia-nido .tarjeta--regencia .tarjeta__icono { color: #7d5f22; }
 .regencia-nido .tarjeta--regencia p,
 .regencia-nido .tarjeta--regencia ul,
 .regencia-nido .tarjeta--regencia dl,
@@ -921,7 +921,6 @@ main { position: relative; z-index: 1; }
   font-size: 1.15rem;
 }
 .regencia-nido a.tarjeta--regencia { text-decoration: none; }
-.regencia-nido a.tarjeta--regencia:hover { transform: translateY(-3px); }
 /* textos bajo los títulos de sección */
 .regencia-nido .seccion__cabecera > p:not(.antetitulo):not(.destacado) {
   font-family: "Cormorant Garamond", var(--serif);
@@ -1417,7 +1416,6 @@ main { position: relative; z-index: 1; }
 .tarjeta--ancha.tarjeta--regencia p { max-width: 46ch; }
 .tarjeta--regencia a:not(.boton) { color: #27345f; }
 .tarjeta--enlazada:hover {
-  transform: translateY(-3px);
   box-shadow: var(--sombra-alta);
   border-color: var(--borde-fuerte);
 }
@@ -1455,7 +1453,6 @@ main { position: relative; z-index: 1; }
   aspect-ratio: 1200 / 520;
 }
 .mapa img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
-.mapa:hover img { transform: scale(1.02); }
 .mapa__boton {
   position: absolute;
   left: 1rem;
@@ -1948,7 +1945,6 @@ main { position: relative; z-index: 1; }
               border-color var(--transicion);
 }
 .libro:hover {
-  transform: translateY(-2px);
   box-shadow: var(--sombra-alta);
   border-color: var(--borde-fuerte);
 }
@@ -2304,3 +2300,20 @@ html.intro-montada::before { display: none; }
 @media (min-width: 861px) and (max-width: 999px) {
   .estado-hueco > .estado:hover .estado__mas { max-width: 0; opacity: 0; margin-left: -.5rem; }
 }
+
+/* Estantería: «Ver el catálogo completo» como enlace de texto, para que
+   «Dame otro libro» sea el único botón del recuadro */
+.enlace-discreto {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .4rem .3rem;
+  font: 600 1rem/1.2 "Cormorant Garamond", var(--serif);
+  color: var(--azul-regencia, var(--acento-osc));
+  text-decoration: underline;
+  text-decoration-color: rgba(176, 138, 62, .6);
+  text-underline-offset: .22em;
+  transition: color var(--transicion), text-decoration-color var(--transicion);
+}
+.enlace-discreto:hover { color: var(--acento); text-decoration-color: var(--acento); }
+.enlace-discreto .boton__flecha { width: 1em; height: 1em; }
